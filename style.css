@@ -1,0 +1,44 @@
+body {
+    background: #eef2ff;
+    font-family: Arial, sans-serif;
+    padding: 40px;
+}
+
+.letter {
+    background: white;
+    max-width: 900px;
+    margin: auto;
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.sender {
+    text-align: right;
+}
+
+.date {
+    text-align: right;
+    margin-bottom: 40px;
+}
+
+.receiver {
+    margin-bottom: 40px;
+}
+
+h1 {
+    color: #1e3a8a;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #4f46e5;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+p,
+li,
+address {
+    line-height: 1.8;
+}
